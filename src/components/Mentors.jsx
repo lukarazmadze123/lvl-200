@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 export default function Mentors() {
   return (
-    <div className='bg-[url(./assets/bgg.png)] bg-cover flex flex-col gap-[20px] h-[100vh]  max-sm:h-[450vh]'>
+    <div className='bg-[url(./assets/bgg.png)] bg-cover flex flex-col gap-[20px] h-full  max-sm:h-[450vh]'>
         <header className=' w-full border-b-5 border-cyan-400/20 shadow-[0_10px_30px_rgba(0,0,0,0.3),0_0_60px_rgba(0,150,255,0.15)]  text-white bg-[#191a2d] p-[15px] flex items-center justify-around shadow-[0_20px_40px_rgba(0,0,0,0.8),_inset_0_1px_1px_rgba(255,255,255,0.05)]'>
             <h1 className='flex text-[30px] items-center '><img src="./assets/chad.png" alt="chad" className='w-[40px] h-[40px] max-sm:hidden' /><b>GOA</b></h1>
             <ul className='flex gap-[30px] text-[30px] max-sm:hidden'>
